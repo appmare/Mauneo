@@ -1,0 +1,66 @@
+Mauneo — Software Licence Agreement
+Copyright (c) 2026 AppMare. All rights reserved.
+
+Mauneo (formerly MauiWeb) is commercial software published by AppMare. Your use of it is governed
+by the Mauneo Terms of Use at https://mauneo.appmare.com/terms.html, which are
+the full and controlling agreement. This file is a summary for convenience; if
+anything here and the Terms of Use differ, the Terms of Use apply.
+
+By installing, restoring or using the Mauneo package you agree to the Terms of
+Use. If you do not agree, do not use Mauneo.
+
+1. Free development use
+   You may use Mauneo without a licence key, with no time limit, for building
+   and testing on local and private hosts: localhost, private network addresses,
+   and .local, .test, .localhost and .internal hosts.
+
+2. Paid licence
+   Running Mauneo on a public domain requires a paid licence that covers that
+   domain, available at https://mauneo.appmare.com. A licence is a
+   non-exclusive, non-transferable right, valid while the licence is current, for
+   everyone in your organisation to:
+     - build any number of applications and websites with Mauneo; and
+     - deploy and run the compiled Mauneo files as part of those applications,
+       on the domains the licence covers, on servers you control.
+   Your visitors and users do not need their own licence.
+
+3. Restrictions
+   Except where the law expressly allows it despite this agreement (for example,
+   limited decompilation for interoperability), you must not:
+     - reverse engineer, decompile or disassemble Mauneo, or try to obtain its
+       source code;
+     - distribute, sell, rent, sublicense or publish Mauneo on its own, or its
+       source code, outside your own applications;
+     - include Mauneo in a framework, SDK, builder, low-code or no-code tool, or
+       any other product meant for other people to build applications with;
+     - use Mauneo, or anything learned by examining it, to build a product that
+       competes with Mauneo, or to train a machine-learning model;
+     - remove or alter any copyright or licence notice;
+     - circumvent, disable or interfere with the licence check, or use a key
+       outside the domains on your order.
+
+4. Ownership
+   Mauneo, its source code, design, documentation and the AppMare and Mauneo
+   names and logos belong to AppMare and its licensors. This agreement grants the
+   licence above and no other rights. "Mauneo" and "AppMare" are trademarks of
+   AppMare. .NET MAUI is a trademark of Microsoft; Mauneo is not affiliated with
+   Microsoft.
+
+5. Third-party components
+   Mauneo includes and uses open-source components under their own licences. See
+   the THIRD-PARTY-NOTICES file distributed with this package.
+
+6. No warranty; limitation of liability
+   Mauneo is provided "AS IS", without warranty of any kind, express or implied,
+   including merchantability, fitness for a particular purpose and
+   non-infringement. To the extent the law allows, AppMare is not liable for any
+   indirect or consequential loss, lost profits or lost data, and its total
+   liability is limited to the amount you paid for your licence in the 12 months
+   before the claim. Nothing here limits liability that cannot be limited by law.
+
+7. Governing law
+   This agreement is governed by the laws of the Arab Republic of Egypt, and the
+   courts of Cairo, Egypt have jurisdiction, as set out in the Terms of Use.
+
+Full terms: https://mauneo.appmare.com/terms.html
+Contact:    contact@appmare.com

@@ -1,0 +1,28 @@
+name: Something doesn't work
+description: A page, control or setup step that behaves differently on the web
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: A small page that shows it
+      description: XAML and C#, as short as you can. Please leave out keys and private data.
+      render: xml
+  - type: input
+    id: version
+    attributes:
+      label: Mauneo version
+      placeholder: 1.2.1
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Safari on iPhone

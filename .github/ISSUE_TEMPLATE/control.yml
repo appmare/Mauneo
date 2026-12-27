@@ -1,0 +1,15 @@
+name: Ask for a control or library
+description: A MAUI control or library you need on the web
+labels: [enhancement]
+body:
+  - type: input
+    id: control
+    attributes:
+      label: Control or library
+      placeholder: Name and NuGet or GitHub link
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: How does your app use it?

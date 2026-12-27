@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Docs
+    url: https://mauneo.appmare.com/docs.html
+    about: Setup, options, page addresses, deploying
