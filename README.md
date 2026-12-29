@@ -5,7 +5,7 @@
 Mauneo is a library that runs a .NET MAUI app as a website. The app runs on an ASP.NET Core server and the
 browser gets HTML. You keep the XAML, C# and view models you already have, and visitors don't download WebAssembly.
 
-[Website](https://mauneo.appmare.com) · [Playground](https://mauneo.appmare.com/playground.html) · [Gallery](https://mauneo.appmare.com/gallery.html) · [Docs](https://mauneo.appmare.com/docs.html) · [FAQ](FAQ.md)
+[Website](https://mauneo.com) · [Playground](https://mauneo.com/playground.html) · [Gallery](https://mauneo.com/gallery.html) · [Docs](https://mauneo.com/docs.html) · [FAQ](FAQ.md)
 
 ![The same .NET MAUI app in a desktop browser and a phone browser](docs/mauneo.png)
 
@@ -77,7 +77,7 @@ Open <http://localhost:5280>. It's free on localhost, with no key and no sign-up
    ```
 
 Then `dotnet run --urls http://localhost:5280`. The
-[full guide](https://mauneo.appmare.com/convert-maui-app-to-website.html) covers what carries over and what to check.
+[full guide](https://mauneo.com/convert-maui-app-to-website.html) covers what carries over and what to check.
 
 ## Samples
 
@@ -126,15 +126,15 @@ Mauneo was called MauiWeb until December 2026. If you have `AppMare.MauiWeb` or 
   [Avalonia's MAUI backend](https://github.com/AvaloniaUI/Avalonia.Controls.Maui), which run the app in the browser on WebAssembly.
 - **You're starting fresh and the web is the main product.** Blazor is a good choice.
 - **Your app keeps per-user data in `static` fields.** Visitors share one server process by default, so read
-  [session isolation](https://mauneo.appmare.com/docs.html#isolation) before you go live.
+  [session isolation](https://mauneo.com/docs.html#isolation) before you go live.
 - **You depend on native SDKs or third-party drawn controls.** They need a web version. Try your app on localhost first.
 
-The [comparison page](https://mauneo.appmare.com/compare.html) puts the options side by side.
+The [comparison page](https://mauneo.com/compare.html) puts the options side by side.
 
 ## Price
 
 Free for building and testing on localhost and private hosts. A live domain needs a paid license,
-[from $249 a year](https://mauneo.appmare.com/pricing.html). Open-source projects and students get one free.
+[from $249 a year](https://mauneo.com/pricing.html). Open-source projects and students get one free.
 
 ## Questions and bugs
 

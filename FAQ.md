@@ -6,7 +6,7 @@ Not on its own. Microsoft ships .NET MAUI for Android, iOS, macOS and Windows. T
 
 | Option | Where the app runs | Your MAUI XAML | Good for |
 | --- | --- | --- | --- |
-| [Mauneo](https://mauneo.appmare.com) | Your server; the browser gets HTML | Kept | Pages that open fast and show up in search |
+| [Mauneo](https://mauneo.com) | Your server; the browser gets HTML | Kept | Pages that open fast and show up in search |
 | [Platform.Maui.Web](https://github.com/shinyorg/mauiplatforms) | The browser, on WebAssembly | Kept | Free, static hosting |
 | [Avalonia's MAUI backend](https://github.com/AvaloniaUI/Avalonia.Controls.Maui) | The browser, on WebAssembly | Kept | Static hosting, Linux desktop |
 | [Uno Platform](https://platform.uno) | The browser, on WebAssembly | Ported to WinUI XAML | New apps in WinUI XAML |
@@ -41,7 +41,7 @@ They build from the same project as before. You add a `net11.0` target and one o
 ## Can search engines read the pages?
 
 Yes. The text is in the first HTML. Page addresses, titles and descriptions are set from your app: see
-[search engines](https://mauneo.appmare.com/docs.html#seo).
+[search engines](https://mauneo.com/docs.html#seo).
 
 ## Which versions do I need?
 
@@ -55,10 +55,10 @@ Move the app to .NET MAUI first.
 ## Do Syncfusion and other control libraries work?
 
 Their layouts show their children. Controls they draw themselves show as an empty box until they have a web version. See
-[other control libraries](https://mauneo.appmare.com/docs.html#third-party), or
+[other control libraries](https://mauneo.com/docs.html#third-party), or
 [ask for a control](https://github.com/appmare/Mauneo/issues/new/choose).
 
 ## Is it free?
 
 Free for building and testing on localhost and private hosts. A live domain is
-[from $249 a year](https://mauneo.appmare.com/pricing.html). Open-source projects and students get a free license.
+[from $249 a year](https://mauneo.com/pricing.html). Open-source projects and students get a free license.
