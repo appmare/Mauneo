@@ -133,13 +133,13 @@ The [comparison page](https://mauneo.com/compare.html) puts the options side by 
 
 ## Price
 
-Free for building and testing on localhost and private hosts. A live domain needs a paid license,
-[from $249 a year](https://mauneo.com/pricing.html). Open-source projects and students get one free.
+Free for projects that aren't in production: get your key at [mauneo.com/account](https://mauneo.com/account.html). A site in production needs a paid
+license for each developer, [from $599 a year](https://mauneo.com/pricing.html), with a 30-day free trial. Open-source projects and students get one free.
 
 ## Questions and bugs
 
 [Open an issue](https://github.com/appmare/Mauneo/issues/new/choose). For a bug, a small page that shows the problem helps the most.
-Orders and license keys: contact@appmare.com.
+Orders and license keys: contact@mauneo.com.
 
 The samples are MIT. Mauneo itself is under the [Mauneo license](LICENSE.txt). It is made by
 [AppMare](https://appmare.com) and isn't affiliated with Microsoft.
