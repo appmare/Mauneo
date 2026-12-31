@@ -2,8 +2,18 @@
 
 [![NuGet](https://img.shields.io/nuget/v/AppMare.Mauneo.Maui?label=NuGet)](https://www.nuget.org/packages/AppMare.Mauneo.Maui)
 
-Mauneo is a library that runs a .NET MAUI app as a website. The app runs on an ASP.NET Core server and the
-browser gets HTML. You keep the XAML, C# and view models you already have, and visitors don't download WebAssembly.
+Mauneo is a library that runs a .NET MAUI app as a website. You keep the XAML, C# and view models you already have,
+and choose where the app runs:
+
+| | In the browser (preview) | On your server |
+| --- | --- | --- |
+| Package | [AppMare.Mauneo.Maui.Browser](https://www.nuget.org/packages/AppMare.Mauneo.Maui.Browser) | [AppMare.Mauneo.Maui](https://www.nuget.org/packages/AppMare.Mauneo.Maui) |
+| What it does | `dotnet publish` turns the app into JavaScript files | the app runs on ASP.NET Core and sends HTML |
+| You host | plain files, on any web host | an ASP.NET Core app |
+| Search engines | read very little of it | read every page |
+| Your code | goes to the visitor | stays on your server |
+
+One app can be published both ways, and one license covers both. Neither downloads a WebAssembly runtime.
 
 [Website](https://mauneo.com) · [Playground](https://mauneo.com/playground.html) · [Gallery](https://mauneo.com/gallery.html) · [Docs](https://mauneo.com/docs.html) · [FAQ](FAQ.md)
 
@@ -25,7 +35,18 @@ dotnet run --project MyApp.Web
 
 Open <http://localhost:5280>. It's free on localhost, with no key and no sign-up.
 
-## Add it to an app you already have
+To have the browser version too:
+
+```bash
+dotnet new install AppMare.Mauneo.Templates::1.4.2-preview.3
+dotnet new mauneo-browser -n MyApp.Browser --app ../MyApp/MyApp.csproj
+cd MyApp.Browser
+dotnet run        # http://localhost:5290, needs Node.js 22 or later
+```
+
+The steps for an app you already have, hosting and limits: [Browser version](https://mauneo.com/docs.html#browser).
+
+## Add the server version to an app you already have
 
 1. Add plain `net11.0` to your app's `TargetFrameworks`, and keep `OutputType` for the phone targets only:
 
