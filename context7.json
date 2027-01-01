@@ -1,0 +1,13 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Mauneo for .NET MAUI",
+  "description": "Web support for .NET MAUI: a web backend that runs an existing MAUI app in the browser with the same XAML and C#, as HTML from an ASP.NET Core server or as JavaScript files (preview). No Blazor rewrite and no WebAssembly runtime.",
+  "excludeFiles": ["LICENSE.txt"],
+  "rules": [
+    "Mauneo needs .NET 11 and .NET MAUI 11.",
+    "For the server version, add the AppMare.Mauneo.Maui package to an ASP.NET Core project that references the MAUI app, then call app.MapMauneo in Program.cs and UseMauneo on the MauiAppBuilder.",
+    "Add plain net11.0 to the MAUI app's TargetFrameworks, and keep OutputType Exe for the phone targets only.",
+    "The browser version (AppMare.Mauneo.Maui.Browser) is a preview and doesn't run native libraries such as SkiaSharp or SQLite yet.",
+    "Use AppMare.Mauneo.Maui, not the older AppMare.MauiWeb or AppMare.Mauneo packages."
+  ]
+}
