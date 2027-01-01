@@ -38,7 +38,7 @@ Open <http://localhost:5280>. It's free on localhost, with no key and no sign-up
 To have the browser version too:
 
 ```bash
-dotnet new install AppMare.Mauneo.Templates::1.4.2-preview.3
+dotnet new install AppMare.Mauneo.Templates::1.4.2-preview.5
 dotnet new mauneo-browser -n MyApp.Browser --app ../MyApp/MyApp.csproj
 cd MyApp.Browser
 dotnet run        # http://localhost:5290, needs Node.js 22 or later
