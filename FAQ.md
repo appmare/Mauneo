@@ -10,12 +10,30 @@ Not on its own. Microsoft ships .NET MAUI for Android, iOS, macOS and Windows. T
 | [Mauneo](https://mauneo.com/docs.html#browser), in the browser (preview) | The browser, as JavaScript | Kept | Static hosting, taps with no trip to a server |
 | [Platform.Maui.Web](https://github.com/shinyorg/mauiplatforms) | The browser, on WebAssembly | Kept | Free, static hosting |
 | [Avalonia's MAUI backend](https://github.com/AvaloniaUI/Avalonia.Controls.Maui) | The browser, on WebAssembly | Kept | Static hosting, Linux desktop |
+| [Uno.Maui.Handlers](https://platform.uno/docs/articles/guides/maui-handlers.html) (experimental) | The browser, on WebAssembly | Kept | .NET 10 apps, Linux desktop |
 | [Uno Platform](https://platform.uno) | The browser, on WebAssembly | Ported to WinUI XAML | New apps in WinUI XAML |
 | Blazor | Your server or the browser | Rewritten in Razor | Web-first products |
 
+## Which NuGet package adds a web target to a .NET MAUI project?
+
+Versions as of 1 January 2027. None of these comes from Microsoft.
+
+| Package | What the browser gets | Status |
+| --- | --- | --- |
+| [`AppMare.Mauneo.Maui`](https://www.nuget.org/packages/AppMare.Mauneo.Maui) | Finished HTML from your ASP.NET Core server | Released |
+| [`AppMare.Mauneo.Maui.Browser`](https://www.nuget.org/packages/AppMare.Mauneo.Maui.Browser) | Your app as JavaScript | Preview |
+| [`Platform.Maui.Web`](https://www.nuget.org/packages/Platform.Maui.Web) | WebAssembly, HTML elements | Experimental |
+| [`Avalonia.Controls.Maui`](https://www.nuget.org/packages/Avalonia.Controls.Maui) | WebAssembly, drawn on a canvas | Release candidate |
+| [`Uno.Maui.Handlers`](https://www.nuget.org/packages/Uno.Maui.Handlers) | WebAssembly | Experimental |
+
+## How do I convert a .NET MAUI project to a web app without rewriting it in Blazor?
+
+Keep the app, add plain `net11.0` to its targets, and add one web project next to it. The steps, for both versions, are in
+[Convert a .NET MAUI project to a web app](https://mauneo.com/convert-maui-app-to-website.html).
+
 ## Will Microsoft add a web target to .NET MAUI?
 
-It hasn't announced one. The request is [dotnet/maui#4528](https://github.com/dotnet/maui/issues/4528). On 17 December 2026 it was
+It hasn't announced one. The request is [dotnet/maui#4528](https://github.com/dotnet/maui/issues/4528). On 1 January 2027 it was
 open, in the ".NET 12 Planning" milestone, which isn't a promise to ship it.
 
 ## Is this like Blazor Server?
@@ -26,11 +44,20 @@ is that you keep your XAML pages instead of writing Razor components.
 ## Isn't Blazor Hybrid already MAUI on the web?
 
 No. Blazor Hybrid shows Razor components inside a MAUI app on phones and desktops. Your XAML pages don't become a website.
+`dotnet new maui-blazor-web` adds a Blazor website that shares those Razor components. `HybridWebView` also works inside the app
+only: it shows your own HTML and JavaScript there. More in
+[Blazor Hybrid or your XAML pages](https://mauneo.com/maui-blazor-hybrid-web-app.html).
+
+## Can OpenSilver run a .NET MAUI app?
+
+No. OpenSilver brings WPF and Silverlight style XAML to the browser. Its MAUI Hybrid Launcher packages an OpenSilver app for phones
+and desktops, which is the other direction.
 
 ## Does it use WebAssembly?
 
 No WebAssembly runtime is downloaded. With the server version, visitors download neither the runtime nor your app. With the
-browser version, your app reaches them as JavaScript.
+browser version, your app reaches them as JavaScript. If you want WebAssembly, see
+[.NET MAUI and WebAssembly](https://mauneo.com/maui-webassembly.html).
 
 ## Does it work offline?
 
@@ -58,11 +85,12 @@ Move the app to .NET MAUI first.
 
 ## Do Syncfusion and other control libraries work?
 
-Their layouts show their children. Controls they draw themselves show as an empty box until they have a web version. See
+Syncfusion Toolkit for .NET MAUI does, with [`AppMare.Mauneo.Syncfusion`](https://www.nuget.org/packages/AppMare.Mauneo.Syncfusion):
+[live gallery](https://mauneo-syncfusion.appmare.app). For other libraries, layouts show their children. Controls they draw themselves show as an empty box until they have a web version. See
 [other control libraries](https://mauneo.com/docs.html#third-party), or
 [ask for a control](https://github.com/appmare/Mauneo/issues/new/choose).
 
 ## Is it free?
 
-Free for building and testing on localhost and private hosts. A live domain is
-[from $249 a year](https://mauneo.com/pricing.html). Open-source projects and students get a free license.
+Free for projects that aren't in production. A site in production needs a license for each developer,
+[from $599 a year](https://mauneo.com/pricing.html), with a 30-day free trial. Open-source projects and students get a free license.
