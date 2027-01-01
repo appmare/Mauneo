@@ -35,4 +35,4 @@ dotnet run --project MyApp.Web
 For an app you already have, follow [the steps in the README](../README.md#add-the-server-version-to-an-app-you-already-have).
 
 More: [Avalonia's MAUI backend and Mauneo](avalonia-maui.md) · [full comparison](https://mauneo.com/compare.html). This page is written by
-the makers of Mauneo. If something here is wrong or out of date, [open an issue](https://github.com/appmare/Mauneo/issues/new/choose).
+the makers of Mauneo. If something here is wrong or out of date, [open an issue](https://github.com/appmare/Mauneo-Maui-Web/issues/new/choose).

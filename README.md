@@ -171,7 +171,7 @@ license for each developer, [from $599 a year](https://mauneo.com/pricing.html),
 
 ## Questions and bugs
 
-[Open an issue](https://github.com/appmare/Mauneo/issues/new/choose). For a bug, a small page that shows the problem helps the most.
+[Open an issue](https://github.com/appmare/Mauneo-Maui-Web/issues/new/choose). For a bug, a small page that shows the problem helps the most.
 Orders and license keys: contact@mauneo.com.
 
 The samples are MIT. Mauneo itself is under the [Mauneo license](LICENSE.txt). It is made by

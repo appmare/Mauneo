@@ -94,7 +94,7 @@ Move the app to .NET MAUI first.
 Syncfusion Toolkit for .NET MAUI does, with [`AppMare.Mauneo.Syncfusion`](https://www.nuget.org/packages/AppMare.Mauneo.Syncfusion):
 [live gallery](https://mauneo-syncfusion.appmare.app). For other libraries, layouts show their children. Controls they draw themselves show as an empty box until they have a web version. See
 [other control libraries](https://mauneo.com/docs.html#third-party), or
-[ask for a control](https://github.com/appmare/Mauneo/issues/new/choose).
+[ask for a control](https://github.com/appmare/Mauneo-Maui-Web/issues/new/choose).
 
 ## Is it free?
 
