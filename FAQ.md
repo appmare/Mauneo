@@ -14,6 +14,12 @@ Not on its own. Microsoft ships .NET MAUI for Android, iOS, macOS and Windows. T
 | [Uno Platform](https://platform.uno) | The browser, on WebAssembly | Ported to WinUI XAML | New apps in WinUI XAML |
 | Blazor | Your server or the browser | Rewritten in Razor | Web-first products |
 
+## Is there a web backend for .NET MAUI?
+
+Microsoft doesn't ship one. A backend is the set of handlers that draws MAUI pages and controls on a platform, and third parties make
+them for the web: Mauneo draws HTML, from your server or from JavaScript in the browser. Platform.Maui.Web, Avalonia's MAUI backend
+and Uno.Maui.Handlers run on WebAssembly (WASM) in the browser.
+
 ## Which NuGet package adds a web target to a .NET MAUI project?
 
 Versions as of 1 January 2027. None of these comes from Microsoft.

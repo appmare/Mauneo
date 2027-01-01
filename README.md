@@ -1,9 +1,12 @@
-# Mauneo: run an existing .NET MAUI app in the browser
+# Mauneo: a web backend for .NET MAUI
+
+**Run an existing .NET MAUI app in the browser.**
 
 [![NuGet](https://img.shields.io/nuget/v/AppMare.Mauneo.Maui?label=NuGet)](https://www.nuget.org/packages/AppMare.Mauneo.Maui)
 
-Mauneo is a library that adds web support to an existing .NET MAUI app. You keep the XAML, C# and view models you already
-have, with no Blazor rewrite and no WebAssembly runtime, and choose where the app runs:
+Mauneo is a web backend for .NET MAUI: the handlers that draw a MAUI app's pages and controls as HTML, next to the Android, iOS,
+Mac and Windows ones you already use. You keep your XAML, C# and view models, with no Blazor rewrite and no WebAssembly
+(WASM) runtime, and choose where the app runs:
 
 | | In the browser (preview) | On your server |
 | --- | --- | --- |
@@ -19,8 +22,8 @@ One app can be published both ways, and one license covers both. Neither downloa
 
 ![The same .NET MAUI app in a desktop browser and a phone browser](docs/mauneo.png)
 
-This repository is the place for questions, bug reports and samples. Mauneo is a commercial, closed-source
-package, so its source code isn't here.
+This repository is the place for questions, bug reports and [13 sample apps](#samples) with full source. Mauneo itself is a commercial,
+closed-source package, so the library's source code isn't here.
 
 ## Start a new app
 
