@@ -1,6 +1,6 @@
-# Mauneo: a web backend for .NET MAUI
+# Mauneo: web support for .NET MAUI
 
-**Run an existing .NET MAUI app in the browser.**
+**A web backend that runs your existing .NET MAUI app in the browser.**
 
 [![NuGet](https://img.shields.io/nuget/v/AppMare.Mauneo.Maui?label=NuGet)](https://www.nuget.org/packages/AppMare.Mauneo.Maui)
 
@@ -18,7 +18,8 @@ Mac and Windows ones you already use. You keep your XAML, C# and view models, wi
 
 One app can be published both ways, and one license covers both. Neither downloads a WebAssembly runtime.
 
-[Website](https://mauneo.com) · [Playground](https://mauneo.com/playground.html) · [Gallery](https://mauneo.com/gallery.html) · [Docs](https://mauneo.com/docs.html) · [FAQ](FAQ.md)
+[Website](https://mauneo.com) · [Playground](https://mauneo.com/playground.html) · [Gallery](https://mauneo.com/gallery.html) · [Docs](https://mauneo.com/docs.html) · [FAQ](FAQ.md) ·
+[Every web option for MAUI](docs/web-support.md) · [Mauneo and Avalonia](docs/avalonia-maui.md)
 
 ![The same .NET MAUI app in a desktop browser and a phone browser](docs/mauneo.png)
 
