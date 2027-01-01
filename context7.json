@@ -1,6 +1,6 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
-  "projectTitle": "Mauneo for .NET MAUI",
+  "projectTitle": "Mauneo: run .NET MAUI on the web",
   "description": "Web support for .NET MAUI: a web backend that runs an existing MAUI app in the browser with the same XAML and C#, as HTML from an ASP.NET Core server or as JavaScript files (preview). No Blazor rewrite and no WebAssembly runtime.",
   "excludeFiles": ["LICENSE.txt"],
   "rules": [
